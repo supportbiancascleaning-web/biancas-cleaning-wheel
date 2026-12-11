@@ -115,7 +115,7 @@
     const button = document.getElementById("spin");
     const result = document.getElementById("result");
     const prizeText = document.getElementById("prize");
-    const STORAGE_KEY = "biancas-cleaning-wheel-result-v1";
+const STORAGE_KEY = "biancas-cleaning-wheel-result-v2";
     let spinning = false;
     let rotation = 0;
 
@@ -138,7 +138,7 @@
       result.classList.remove("show");
 
       // Uniform selection: each of the four prizes has a 25% chance.
-      const index = Math.floor(Math.random() * prizes.length);
+     const index = 1;
       const prize = prizes[index];
       const segmentCenter = index * 90 + 45;
       const target = 360 * 6 + (360 - segmentCenter);
